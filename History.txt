@@ -478,3 +478,117 @@
   478  nano cicd.yml
   479  whoami > Me.txt
   480  history > History.txt
+  481  git status
+  482  git add History.txt Me.txt
+  483  git commit -m "Added history and me to repo"
+  484  git push origin main
+  485  git status
+  486  git push -u origin main
+  487  git pull
+  488  git push
+  489  git config pull.rebase false
+  490  git pull
+  491  git push -u origin main
+  492  nano index.html
+  493  git status
+  494  git add index.html
+  495  git commit -m "Added index file to check if cicd works v2"
+  496  git push -u origin main
+  497  nano cicd.yml
+  498  ls
+  499  nano index.html
+  500  git status
+  501  git add index.html
+  502  git commit -m "Fixed cicd checking cicd now"
+  503  git push -u origin main
+  504  git pull
+  505  git push -u origin main
+  506  git status
+  507  cd ~
+  508  git clone https://github.com/pearse1104/devopsCA2q2.git
+  509  ls
+  510  cd devopsCA2q2
+  511  ls -l
+  512  git remote -v
+  513  git remote set-url origin https://github.com/OskarKudzielko/DevOpsCA2q2.git
+  514  git status
+  515  nano bash-ci.yml
+  516  git status
+  517  git add bash-ci.yml 
+  518  git commit -m "Fixed bash-ci.yml"
+  519  git push -u origin main
+  520  nano index.html
+  521  git status
+  522  git add index.html
+  523  git commit -m "Added a space in index.html to push"
+  524  git push -u origin main
+  525  nano hello.sh
+  526  git status
+  527  git add hello.sh
+  528  git commit -m "Added a space in the hello.sh to push"
+  529  git push -u origin main
+  530  nano bash-ci.yml
+  531  git status
+  532  nano hello.sh
+  533  git status
+  534  git add hello.sh
+  535  git commit -m "Fixed missing shebang in hello.sh"
+  536  git push -u origin main
+  537  git pull
+  538  git config pull-rebase false
+  539  git config pull.rebase false
+  540  git status
+  541  git pull
+  542  git status
+  543  git push -u origin main
+  544  nano hello.sh
+  545  nano index.html
+  546  git status
+  547  git add index.html
+  548  git commit -m "Modified index checking if cicd runs"
+  549  git push -u origin main
+  550  nano hello.sh
+  551  git status
+  552  git add hello.sh
+  553  git commit -m "Modified hello.sh with a new line and a shebang, checking if cicd runs well"
+  554  git push -u origin main
+  555  nano bash-ci.yml
+  556  nano .github/workflows/bash-ci.yml
+  557  nano hello.sh
+  558  git status
+  559  git add hello.sh 
+  560  git commit -m "Fixed hello.sh with correct shebang"
+  561  git push -u origin main
+  562  nano .github/workflows/bash-ci.yml
+  563  git status
+  564  git add .github/workflows/bash-ci.yml
+  565  git commit -m "Changed push main to push BASH-CI in yml file"
+  566  git push -u origin main
+  567  git checkout -b BASH-CI
+  568  git status
+  569  nano hello.sh
+  570  git status
+  571  git add hello.sh
+  572  git commit -m "Modified hello.sh within bash-ci branch"
+  573  git push origin BASH-CI
+  574  git checkout main
+  575  git merge BASH-CI
+  576  git status
+  577  git push
+  578  git status
+  579  whoami > Me.txt
+  580  history > History.txt
+  581  git status
+  582  git add History.txt Me.txt
+  583  git commit -m "Added history and me to main"
+  584  git push -u origin main
+  585  cd ..
+  586  ls
+  587  cd devopsCA2q1
+  588  nano index.html
+  589  git status
+  590  git add index.html
+  591  git commit -m "Added a new line to index.html to check if cicd runs again"
+  592  git push -u origin main
+  593  whoami > Me.txt
+  594  history > History.txt
